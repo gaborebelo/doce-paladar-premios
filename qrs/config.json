@@ -1,0 +1,17 @@
+{
+  "baseUrl": "https://jogue.docepaladar.com.br/",
+  "lojas": [
+    {
+      "slug": "anashopping",
+      "mesas": 30
+    },
+    {
+      "slug": "bougainville",
+      "mesas": 20
+    },
+    {
+      "slug": "setor-bueno",
+      "mesas": 15
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "doce-paladar-premios",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/app.js",
+    "gen:qrs": "node scripts/generate-qrs.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "qrcode": "^1.5.3"
+  }
+}
